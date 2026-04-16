@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/anand/Library/Application Support/Herd/bin/php85",
+            "args": [
+                "/Users/anand/dev/personal/tmprbt/LaraMail/vendor/orchestra/testbench-core/laravel/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
